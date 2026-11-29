@@ -7,21 +7,21 @@
   releases = {
     aarch64-darwin = {
       target = "aarch64-apple-darwin";
-      hash = "sha256-MJJLSvpOR+MIr3Qnf6bDGCFLEueFg6k7SQERGKyOXKc=";
+      hash = "sha256-+pHUv0c7/npQqrhsAx4ZTQ44tKEyQwT/c+myLNvI75o=";
     };
     aarch64-linux = {
       target = "aarch64-unknown-linux-musl";
-      hash = "sha256-LGiFiv4cOC4wZyWfehccT0+ujVa9VzHGscW0Y6Cg5Xo=";
+      hash = "sha256-oiImubBB+mGd2D+UcVob/SKjeQdZzDET8jufsqWZ8e8=";
     };
     x86_64-linux = {
       target = "x86_64-unknown-linux-musl";
-      hash = "sha256-1vUXRDGs4wJ17HaIf+KNv3xLKV57Yh2XBgFe1HY2xEI=";
+      hash = "sha256-HWaeD4t+Egwj/XUgogzr8cizove9Dt302mreOmbnhmM=";
     };
   };
 in
   stdenvNoCC.mkDerivation rec {
     pname = "aube";
-    version = "2.11.0";
+    version = "2.11.1";
 
     src = let
       system = stdenvNoCC.hostPlatform.system;
